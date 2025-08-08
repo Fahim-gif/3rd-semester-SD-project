@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAMPASO</title>
+    <link rel="stylesheet" href="12.css">
+    <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5.15.3/css/all.min.css">
+    <script src="https://unpkg.com/feather-icons"></script> -->
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-left">
+                <a href="12.html">
+                <img src="projectlogo.png" alt="CAMPUSO LOGO" class="logo">
+                </a>
+                <input type="search" placeholder="Search..." class="search">
+                
+            </div>
+
+
+            <ul class="nav-menu">
+                <li><a href="12.html"><i data-feather="home"></i><span>Home</span></a></li>
+                <li><a href="event.html"><i data-feather="calendar"></i><span>Events</span></a></li>
+                <li><a href="Research.html"><i data-feather="book-open"></i><span>Research</span></a></li>
+                <li class="relative notification-item">
+                    <a href="notification.html">
+                        <i data-feather="bell"></i>
+                        <span>Notifications</span>
+                        <span class="notification-count">2</span>
+                    </a>
+                </li>
+                <li><a href="message.html"><i data-feather="message-circle"></i><span>Messaging</span></a></li>
+                <li><a href="setting.html"><i data-feather="settings"></i><span>Setting</span></a></li>
+            </ul>
+            
+            <!-- <div class="auth-button">
+                <a href="login.html" class="login-btn">Login/Signup</a>
+                <a href="auth/login.html" class="login-btn">Login/Signup</a>
+                
+            </div> -->
+
+        </nav>
+    </header>
+
+    <main class="main-container">
+
+        <aside class="sidebar">
+
+
+            <!-- profile e jwar jonno  -->
+            <a href="profile.html" class="profile-link">
+                <div class="profile">
+                  <img src="profile.png" alt="Profile Photo" class="profile-pic" />
+                  <div>
+                    <h2>Durjoy Barua</h2>
+                    <p>International Islamic University Chittagong</p>
+                  </div>
+                </div>
+              </a>
+              <!-- profile e jwar jonno link sesh -->
+
+
+            <ul class="sidebar-links">
+            </ul>
+            <div class="widget">Saved items</div>
+            <div class="widget">Groups</div>
+            <div class="widget">Newsletters</div>
+            <div class="widget">Events<br><small>You have 2 upcoming events</small></div>
+        </aside>
+
+
+        <!-- Feed section suru -->
+        <section class="feed">
+            <div class="create-post">
+                <img src="profile.png" alt="Profile Photo" class="profile-pic">
+                
+                <div class="home-content" id="home">
+                    <input type="text" placeholder="Start a post" class="post-input" id="openPost">
+                </div>
+                
+                <div class="modal" id="postModal">
+                    <div class="modal-content">
+                        <span class="close-btn" id="closePost">&times;</span>
+                        <h2>Create Post</h2>
+                        <textarea placeholder="What's on your mind?" rows="5"></textarea>
+                        <button class="post-btn">Post</button>
+                    </div>
+                </div>
+                
+            </div>
+
+            <ul class="post-options">
+                <li><label class="file-upload">📷 Photo<input type="file" hidden></label></li>
+                <li><label class="file-upload">🎥 Video<input type="file" hidden></label></li>
+                <li><a href="#">📝 Article</a></li>
+            </ul>
+
+    <!-- ....................................post eikhan theke suru............................................................................ -->
+      
+                
+                                <!-- .....................1st post.............................. -->
+            
+
+            <di class="post-list">
+                <div class="post">
+                <div class="post-header">
+                    <img src="iiuc profile.png" alt="Author Photo" class="profile-pic">
+                    <div>
+                    <h2>IIUC official ✅</h2>
+                    <p>International Islamic University Chittagong</p>
+                    </div>
+                </div>
+
+                <p class="post-text">
+#ব্রেকিং 🚨<br>
+২৩ আগস্ট থেকে Next সেমিস্টার এর ক্লাস শুরু।🚨<br>
+৪ অক্টোবর থেকে Next semester এর মিডর্টাম ❤️</p>
+                <div class="post-actions">
+                    <button onclick="increaseLike(this)">❤️ Like <span class="like-count">51</span></button>
+                    <button>💬 Comment</button>
+                    <button>🔁 Repost</button>
+                    <button>📤 Send</button>
+                </div>
+                </div>
+            </di>
+            
+
+                    <!-- .....................2nd post.............................. -->
+
+
+            <div class="post-list">
+                <div class="post">
+                    <div class="post-header">
+                        <img src="profile.png" alt="Author Photo" class="profile-pic">
+                        <div>
+                            <h2>Durjoy Barua</h2>
+                            <p>International Islamic University Chittagong</p>
+                        </div>
+                    </div> 
+                <p>🚨 Our Webinar Has Started! 🚨</p>
+                <p>🔒 Join us now for the high-voltage 𝗙𝗥𝗘𝗘 webinar:
+                    “From Hacker Mindsets to Modern Exploitation Techniques”</p>
+                    <img src="hacker_post.png" alt="Post Image" class="post-image-hacker">
+
+                    <div class="post-actions">
+                        <button onclick="increaseLike(this)">❤️ Like <span class="like-count">23</span></button>
+                        <button>💬 Comment</button>
+                        <button>🔁 Repost</button>
+                        <button>📤 Send</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- .....................3rd post.............................. -->
+
+
+            <di class="post-list">
+                <div class="post">
+                <div class="post-header">
+                    <img src="blank profile.png" alt="Author Photo" class="profile-pic">
+                    <div>
+                    <h2>Anonymous participant</h2>
+                    <p>International Islamic University Chittagong</p>
+                    </div>
+                </div>
+
+                <p class="post-text">
+                    IIUC এর কোনো অফিসার এমপ্লয়ির নামে কোথায় অভিযোগ জানানো যাবে?🤕🤕<br>
+                    যেই ডিপার্টমেন্টে কাজ করেন সেই ডিপার্টমেন্টের চেয়ারম্যান বরাবর লিখিত অভিযোগ জানাতে হবে নাকি অন্য কোথাও জানানো লাগবে?<br> & অভিযোগ অনুসারে যথাযথ পদক্ষেপ কি উনারা নেয়?
+                    দয়াকরে একটু জানান।❤️</p>
+                <div class="post-actions">
+                    <button onclick="increaseLike(this)">❤️ Like <span class="like-count">12</span></button>
+                    <button>💬 Comment</button>
+                    <button>🔁 Repost</button>
+                    <button>📤 Send</button>
+                </div>
+                </div>
+            </di>
+            
+
+
+            <!-- .....................4th post.............................. -->
+
+            <div class="post-list">
+                <div class="post">
+                    <div class="post-header">
+                        <img src="fahim_profile.png" alt="Author Photo" class="profile-pic">
+                        <div>
+                            <h2>Fahim Muntasir Shihab</h2>
+                            <p>International Islamic University Chittagong</p>
+                        </div>
+                    </div>
+                    <p> The beauty of the IIUC institution at night ❤❤</p>
+                    <img src="1st-post.png" alt="Post Image" class="post-image1">
+
+                    <div class="post-actions">
+                        <button onclick="increaseLike(this)">❤️ Like <span class="like-count">31</span></button>
+                        <button>💬 Comment</button>
+                        <button>🔁 Repost</button>
+                        <button>📤 Send</button>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- .....................5th post.............................. -->
+
+            <div class="post-list">
+                <div class="post">
+                    <div class="post-header">
+                        <img src="rafi profile.png" alt="Author Photo" class="profile-pic">
+                        <div>
+                            <h2>Md Amir Hussain Rafi</h2>
+                            <p>International Islamic University Chittagong</p>
+                        </div>
+                    </div>
+                    <p>🚀 Startup World Cup: Bangladesh 2025</p>
+                    <p>🇧🇩 Organized by Dept. of Innovation & Entrepreneurship, DIU</p>
+                    <p>🌎 On the Road to the Global Finale – San Francisco, USA!</p>
+                    <img src="startup.png" alt="Post Image" class="post-image_startup">
+
+                    <div class="post-actions">
+                        <button onclick="increaseLike(this)">❤️ Like <span class="like-count">11</span></button>
+                        <button>💬 Comment</button>
+                        <button>🔁 Repost</button>
+                        <button>📤 Send</button>
+                    </div>
+
+                </div>
+            </div>
+
+
+                    <!-- .....................6th post.............................. -->
+
+            <di class="post-list">
+                <div class="post">
+                <div class="post-header">
+                    <img src="raihan profile.png" alt="Author Photo" class="profile-pic">
+                    <div>
+                    <h2>MD Raihan</h2>
+                    <p>International Islamic University Chittagong</p>
+                    </div>
+                </div>
+
+                <p class="post-text">
+                    ❤️❤️❤️"Excited to share my latest thoughts on sustainable 
+                    living and how small changes can make a big impact.
+                    Let’s make our planet healthier, one step at a time!"❤️❤️❤️
+                </p>
+                <div class="post-actions">
+                    <button onclick="increaseLike(this)">❤️ Like <span class="like-count">0</span></button>
+                    <button>💬 Comment</button>
+                    <button>🔁 Repost</button>
+                    <button>📤 Send</button>
+                </div>
+                </div>
+            </di>
+            
+                <!-- .....................7th post.............................. -->
+
+            <div class="post-list">
+                <div class="post">
+                    <div class="post-header">
+                        <img src="raihan profile.png" alt="Author Photo" class="profile-pic">
+                        <div>
+                            <h2>Md Raihan</h2>
+                            <p>International Islamic University Chittagong</p>
+                        </div>
+                    </div>
+                <p>কালো আকাশে হওয়ার তাণ্ডব ❤️❤️❤️</p>
+                    <img src="2nd-post.png" alt="Post Image" class="post-image-rainy">
+
+                    <div class="post-actions">
+                        <button onclick="increaseLike(this)">❤️ Like <span class="like-count">0</span></button>
+                        <button>💬 Comment</button>
+                        <button>🔁 Repost</button>
+                        <button>📤 Send</button>
+                    </div>
+
+                </div>
+            </div>
+
+
+                <!-- .....................8th post.............................. -->
+
+
+            <di class="post-list">
+                <div class="post">
+                <div class="post-header">
+                    <img src="blank profile.png" alt="Author Photo" class="profile-pic">
+                    <div>
+                    <h2>Anonymous participant</h2>
+                    <p>International Islamic University Chittagong</p>
+                    </div>
+                </div>
+
+                <p class="post-text">
+                    খুব বেশি অসুস্থতার কারণে ক্লাস একেবারেই করতে পারিনি .<br> এদিকে আমার সিজিপি ডাউন.. ২. ০০ এর কম 😢🥺<br>
+                    সামনে এই সেমিস্টার এ ৪. ০০ আনতে চাই.. অভিজ্ঞ যারা পরামর্শ দিন প্লিজ.. কি করলে cgpa বাড়বে??<br> বা আপনারা কে কিভাবে রুটিন ফলো পড়াশোনা মেইনটেইন করেন?❤️</p>
+                <div class="post-actions">
+                    <button onclick="increaseLike(this)">❤️ Like <span class="like-count">0</span></button>
+                    <button>💬 Comment</button>
+                    <button>🔁 Repost</button>
+                    <button>📤 Send</button>
+                </div>
+                </div>
+            </di>
+            
+
+
+                <!-- .....................9th post.............................. -->
+
+
+            <div class="post-list">
+                <div class="post">
+                    <div class="post-header">
+                        <img src="profile.png" alt="Author Photo" class="profile-pic">
+                        <div>
+                            <h2>Durjoy Barua</h2>
+                            <p>International Islamic University Chittagong</p>
+                        </div>
+                    </div>
+                    <p>🎤 পাবলিক স্পিকিং প্রতিযোগিতায় অংশ নিন!<br>
+
+                        ইতিহাস শুধু অতীতের গল্প নয় - এটা "কি হত যদি" দিয়ে ভরা, যে প্রশ্নগুলো আমাদের চিন্তাকে চ্যালেঞ্জ করে। এখনই আপনার মনের কথা বলার সুযোগ!
+                        </p>
+                    <img src="public_speaking_post.png" alt="Post Image" class="post-image_public_speaking">
+
+                    <div class="post-actions">
+                        <button onclick="increaseLike(this)">❤️ Like <span class="like-count">0</span></button>
+                        <button>💬 Comment</button>
+                        <button>🔁 Repost</button>
+                        <button>📤 Send</button>
+                    </div>
+
+                </div>
+            </div>
+
+
+        </section>
+
+    </main>
+
+    <!-- <footer class="footer">
+        <ul class="footer-links">
+            <li><a href="#">About</a></li>
+            <li><a href="#">Help</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Terms</a></li>
+        </ul>
+        <p>International Islamic University Chittagong &copy; 2025</p>
+    </footer> -->
+
+    <script src="12.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+    feather.replace();
+    </script>
+</body>
+</html>

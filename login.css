@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  body {
+    background: url('login background photo.png') no-repeat center center/cover;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+  }
+  
+  .background {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    backdrop-filter: blur(6px);
+    z-index: -1;
+  }
+  
+  .login-container {
+    width: 100%;
+    max-width: 400px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+  }
+  
+  .login-box {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .login-title {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 600;
+    color: #fff;
+  }
+  
+  label {
+    color: #fff;
+    margin-bottom: 5px;
+    font-weight: 500;
+  }
+  
+  input[type="email"],
+  input[type="password"] {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 6px;
+    outline: none;
+  }
+  
+  .options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    color: #fff;
+    font-size: 14px;
+  }
+  
+  .login-btn {
+    padding: 10px;
+    background-color: #3498db;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .login-btn:hover {
+    background-color: #2980b9;
+  }
+  
+  .signup-text {
+    text-align: center;
+    color: #fff;
+    margin-top: 15px;
+  }
+  .signup-text a {
+    color: #ffeb3b;
+    text-decoration: none;
+  }
+  

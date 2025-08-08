@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>User Profile</title>
+<link rel="stylesheet" href="profile.css" />
+</head>
+<body>
+
+<div class="profile-container">
+  <div class="cover-photo"></div>
+  <div class="profile-pic"></div>
+
+  <div class="user-info">
+    <h1>Durjoy Barua</h1>
+    <p class="user-bio">Studying at IIUC ☘️B.Sc(Eng.) in CSE || competitive programmer </p>
+    <p class="user-bio"> codeforces ID : Durjoy_333</p>
+
+    <div class="buttons">
+        <a href="setting.html">
+            <button>Edit Profile</button>
+          </a>
+    </div>
+  </div>
+
+  <div class="tabs">
+    <input type="radio" id="tab-posts" name="tabs" checked>
+    <label for="tab-posts">Posts</label>
+    <input type="radio" id="tab-about" name="tabs">
+    <label for="tab-about">About</label>
+    <input type="radio" id="tab-friends" name="tabs">
+    <label for="tab-friends">Friends</label>
+    <input type="radio" id="tab-photos" name="tabs">
+    <label for="tab-photos">Photos</label>
+
+
+
+
+    <div class="post-list">
+        <div class="post">
+            <div class="post-header">
+                <img src="profile.png" alt="Author Photo" class="profile-pic">
+                <div>
+                    <h2>Durjoy Barua</h2>
+                    <p>International Islamic University Chittagong</p>
+                </div>
+            </div>
+            <img src="iiuc photo for home feed.png" alt="Post Image" class="post-image">
+
+            <div class="post-actions">
+                <button onclick="increaseLike(this)">❤️ Like <span class="like-count">0</span></button>
+                <button>💬 Comment</button>
+                <button>🔁 Repost</button>
+                <button>📤 Send</button>
+            </div>
+
+        </div>
+    </div>
+    <di class="post-list">
+        <div class="post">
+        <div class="post-header">
+            <img src="profile.png" alt="Author Photo" class="profile-pic">
+            <div>
+            <h2>Durjoy Barua</h2>
+            <p>International Islamic University Chittagong</p>
+            </div>
+        </div>
+
+        <p class="post-text">
+            "Excited to share my latest thoughts on sustainable 
+            living and how small changes can make a big impact.
+            Let’s make our planet healthier, one step at a time!"
+        </p>
+        <div class="post-actions">
+            <button onclick="increaseLike(this)">❤️ Like <span class="like-count">0</span></button>
+            <button>💬 Comment</button>
+            <button>🔁 Repost</button>
+            <button>📤 Send</button>
+        </div>
+        </div>
+    </di>
+
+</body>
+</html>

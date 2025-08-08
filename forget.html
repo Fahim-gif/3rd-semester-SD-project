@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Forgot Password</title>
+  <link rel="stylesheet" href="forget.css" />
+</head>
+<body>
+  <div class="background-image"></div>
+
+  <div class="form-container">
+    <h2>Forgot Password</h2>
+    <form id="forgot-password-form" action="/reset-password" method="POST">
+      <input type="email" name="email" id="email" placeholder="Enter your email address" required />
+      <a href="varification.html">
+        <button type="button" class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">
+          Submit
+        </button>
+      </a>
+    </form>
+  </div>
+
+  <script src="forget.js"></script>
+</body>
+</html>
